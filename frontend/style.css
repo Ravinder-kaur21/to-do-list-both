@@ -1,0 +1,13 @@
+body{
+    font-family: Arial;
+    text-align:center;
+    margin-top:50px;
+}
+
+li{
+    margin:10px;
+}
+
+button{
+    margin-left:10px;
+}
